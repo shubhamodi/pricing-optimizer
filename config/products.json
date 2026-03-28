@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "sku": "SKU-APPLE",
+      "name": "Apple",
+      "price": 3.00,
+      "currency": "USD",
+      "category": "fruits"
+    },
+    {
+      "sku": "SKU-BOOK",
+      "name": "Book",
+      "price": 16.00,
+      "currency": "USD",
+      "category": "books"
+    },
+    {
+      "sku": "SKU-PEN",
+      "name": "Pen",
+      "price": 2.50,
+      "currency": "USD",
+      "category": "stationery"
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2024-01-15",
+    "currency_supported": ["USD"],
+    "notes": "TODO: move to database, add inventory tracking"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "tax_rates": {
+    "IN-MH": {
+      "rate": 0.09,
+      "name": "Maharashtra GST",
+      "country": "India",
+      "state": "Maharashtra",
+      "notes": "9% GST rate"
+    },
+    "US-CA": {
+      "rate": 0.0725,
+      "name": "California Sales Tax",
+      "country": "USA",
+      "state": "California",
+      "notes": "7.25% state sales tax"
+    },
+    "US-NY": {
+      "rate": 0.08875,
+      "name": "New York Sales Tax",
+      "country": "USA",
+      "state": "New York",
+      "notes": "8.875% combined state and local tax"
+    }
+  },
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2024-01-15",
+    "default_region": "IN-MH",
+    "notes": "TODO: integrate with tax service API, add more regions"
+  }
+}

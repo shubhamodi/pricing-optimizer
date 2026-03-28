@@ -1,0 +1,247 @@
+[
+  {
+    "name": "Small Cart - Single Promotion",
+    "description": "Simple case with one BXGY promotion",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-APPLE", "qty": 3}
+    ],
+    "promotions": [
+      {
+        "type": "bxgy",
+        "id": "B2G1A",
+        "sku": "SKU-APPLE",
+        "buy": 2,
+        "get": 1,
+        "min_cart_total": 0,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "IN-MH",
+    "expected_savings": 3.00
+  },
+  {
+    "name": "Medium Cart - Multiple Promotions",
+    "description": "Cart with multiple items and promotion types",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-APPLE", "qty": 2},
+      {"sku": "SKU-BOOK", "qty": 1},
+      {"sku": "SKU-PEN", "qty": 3}
+    ],
+    "promotions": [
+      {
+        "type": "percent_off",
+        "id": "PROMO10",
+        "percent": 10,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      },
+      {
+        "type": "fixed_off",
+        "id": "LESS5",
+        "amount": 5,
+        "min_cart_total": 30,
+        "exclusion_group": null
+      },
+      {
+        "type": "bxgy",
+        "id": "B2G1P",
+        "sku": "SKU-PEN",
+        "buy": 2,
+        "get": 1,
+        "min_cart_total": 0,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "US-CA",
+    "expected_savings": 8.50
+  },
+  {
+    "name": "Large Cart - Complex Optimization",
+    "description": "Large cart requiring complex promotion optimization",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-BOOK", "qty": 5},
+      {"sku": "SKU-PEN", "qty": 10}
+    ],
+    "promotions": [
+      {
+        "type": "percent_off",
+        "id": "PROMO10",
+        "percent": 10,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      },
+      {
+        "type": "percent_off",
+        "id": "PROMO20",
+        "percent": 20,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      },
+      {
+        "type": "fixed_off",
+        "id": "LESS10",
+        "amount": 10,
+        "min_cart_total": 50,
+        "exclusion_group": null
+      },
+      {
+        "type": "bxgy",
+        "id": "B2G1B",
+        "sku": "SKU-BOOK",
+        "buy": 2,
+        "get": 1,
+        "min_cart_total": 0,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "US-NY",
+    "expected_savings": 25.60
+  },
+  {
+    "name": "Edge Case - No Valid Promotions",
+    "description": "Cart where no promotions can be applied",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-PEN", "qty": 1}
+    ],
+    "promotions": [
+      {
+        "type": "fixed_off",
+        "id": "LESS5",
+        "amount": 5,
+        "min_cart_total": 30,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "IN-MH",
+    "expected_savings": 0.00
+  },
+  {
+    "name": "Exclusion Group Test",
+    "description": "Testing mutual exclusion between promotions",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-BOOK", "qty": 3}
+    ],
+    "promotions": [
+      {
+        "type": "percent_off",
+        "id": "PROMO10",
+        "percent": 10,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      },
+      {
+        "type": "percent_off",
+        "id": "PROMO15",
+        "percent": 15,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      },
+      {
+        "type": "percent_off",
+        "id": "PROMO20",
+        "percent": 20,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      }
+    ],
+    "tax_region": "US-CA",
+    "expected_savings": 9.60
+  },
+  {
+    "name": "International Pricing",
+    "description": "Testing different tax regions and currencies",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-BOOK", "qty": 2},
+      {"sku": "SKU-PEN", "qty": 5}
+    ],
+    "promotions": [
+      {
+        "type": "percent_off",
+        "id": "PROMO10",
+        "percent": 10,
+        "min_cart_total": 0,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "US-NY",
+    "expected_savings": 4.10
+  },
+  {
+    "name": "High-Value Cart",
+    "description": "Large cart with high-value items",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-BOOK", "qty": 10}
+    ],
+    "promotions": [
+      {
+        "type": "percent_off",
+        "id": "PROMO25",
+        "percent": 25,
+        "min_cart_total": 100,
+        "exclusion_group": null
+      },
+      {
+        "type": "fixed_off",
+        "id": "LESS20",
+        "amount": 20,
+        "min_cart_total": 150,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "IN-MH",
+    "expected_savings": 42.00
+  },
+  {
+    "name": "Mixed Promotion Types",
+    "description": "Testing all promotion types together",
+    "currency": "USD",
+    "items": [
+      {"sku": "SKU-APPLE", "qty": 4},
+      {"sku": "SKU-BOOK", "qty": 2},
+      {"sku": "SKU-PEN", "qty": 6}
+    ],
+    "promotions": [
+      {
+        "type": "percent_off",
+        "id": "PROMO15",
+        "percent": 15,
+        "min_cart_total": 0,
+        "exclusion_group": "A"
+      },
+      {
+        "type": "fixed_off",
+        "id": "LESS8",
+        "amount": 8,
+        "min_cart_total": 40,
+        "exclusion_group": null
+      },
+      {
+        "type": "bxgy",
+        "id": "B3G1A",
+        "sku": "SKU-APPLE",
+        "buy": 3,
+        "get": 1,
+        "min_cart_total": 0,
+        "exclusion_group": null
+      },
+      {
+        "type": "bxgy",
+        "id": "B2G1P",
+        "sku": "SKU-PEN",
+        "buy": 2,
+        "get": 1,
+        "min_cart_total": 0,
+        "exclusion_group": null
+      }
+    ],
+    "tax_region": "US-CA",
+    "expected_savings": 18.45
+  }
+]
